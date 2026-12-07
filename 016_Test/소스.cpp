@@ -148,10 +148,15 @@ struct __declspec(align(64)) CUSINFO
 
 int main()
 {
+	time_t t = time(NULL);
+	srand(t);
+	int a = rand();
+	printf("%d\n", a);
 	
-	while (!_kbhit())
-	{
-		printf("hit me !\t");
-	}
-	
+	int b = t;
+	b *= 214013;
+	b += 2531011;
+	b /= 1024 * 64;
+	b = b & 0x7FFF;
+	printf("b : %d\n", b);
 }
