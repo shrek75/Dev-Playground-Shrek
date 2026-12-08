@@ -1,0 +1,4 @@
+[     ARRAY] [         169aa18] [      44] C:\Users\user\Documents\GitHub\Dev-Playground-Shrek\016_Test\소스.cpp : 164
+[   NOALLOC] [               0]
+[      LEAK] [         169ad98] [       4] C:\Users\user\Documents\GitHub\Dev-Playground-Shrek\016_Test\소스.cpp : 162
+[      LEAK] [         169aa18] [      44] C:\Users\user\Documents\GitHub\Dev-Playground-Shrek\016_Test\소스.cpp : 164

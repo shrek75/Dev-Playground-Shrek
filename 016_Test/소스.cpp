@@ -3,6 +3,7 @@
 #include <thread>
 #include "../Cache_Hit_Check/CacheHitCheck.h"
 #include <conio.h>
+#include "../042_Tracking_Dynamic_Memory/TrackingDynamicMemory.h"
 
 #pragma comment(lib, "C:/Users/user/Documents/GitHub/Dev-Playground-Shrek/Release/Cache_Hit_Check.lib")
 
@@ -146,17 +147,29 @@ struct __declspec(align(64)) CUSINFO
 	FILETIME ftLastOrderData;
 };
 
+
+
+class MT
+{
+public :
+	MT() {}
+	~MT() {}
+	int a = 0;
+};
+
 int main()
 {
-	time_t t = time(NULL);
-	srand(t);
-	int a = rand();
-	printf("%d\n", a);
+	int* a = new int;
+
+	MT* mt = new MT[10];
+	delete mt;
 	
-	int b = t;
-	b *= 214013;
-	b += 2531011;
-	b /= 1024 * 64;
-	b = b & 0x7FFF;
-	printf("b : %d\n", b);
+	int* c = new int[10];
+	
+	int b;
+	delete &b;
+
+	delete[] c;
+
+	return 0;
 }

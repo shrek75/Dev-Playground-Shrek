@@ -1,0 +1,2 @@
+[     ARRAY] [         102aa80] [      44] C:\Users\user\Documents\GitHub\Dev-Playground-Shrek\016_Test\소스.cpp : 162
+[      LEAK] [         102aa80] [      44] C:\Users\user\Documents\GitHub\Dev-Playground-Shrek\016_Test\소스.cpp : 162

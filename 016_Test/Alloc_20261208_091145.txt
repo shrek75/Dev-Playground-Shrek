@@ -1,0 +1,4 @@
+[     ARRAY] [         12caa80] [      44] C:\Users\user\Documents\GitHub\Dev-Playground-Shrek\016_Test\소스.cpp : 164
+[   NOALLOC] [          dafb5c]
+[      LEAK] [         12c9158] [       4] C:\Users\user\Documents\GitHub\Dev-Playground-Shrek\016_Test\소스.cpp : 162
+[      LEAK] [         12caa80] [      44] C:\Users\user\Documents\GitHub\Dev-Playground-Shrek\016_Test\소스.cpp : 164
